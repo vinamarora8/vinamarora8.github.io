@@ -85,7 +85,7 @@ function ProfileRight() {
             {/* Introduction text */}
             <AnimateIn baseDelay={0.2} direction="right" staggerDelay={0.05}>
                 <p className="mb-5 text-justify text-base leading-[25px] md:text-lg">
-                    I am a third year Computer Science Ph.D. student at the
+                    I am a fourth year Computer Science Ph.D. student at the
                     University of Pennsylvania, where I conduct my research at{' '}
                     <Link href="https://nerdslab.github.io/" className="underline">
                         NerDS Lab
